@@ -1,0 +1,13 @@
+## Interface: 110200
+## Title: WoW Terminal
+## Author: Conor Timmis
+## Version: 1.0.0
+## Notes: Terminal interface for customizing WoW settings via commands
+## DefaultState: Enabled
+## LoadOnDemand: 0
+
+Terminal.lua
+TerminalUI.lua
+CommandHandler.lua
+Autocomplete.lua
+
